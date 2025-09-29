@@ -1,0 +1,22 @@
+->Git Commands
+
+
+Step 1: Click on your git repository
+
+Step 2: You can see the green "Code" button.
+
+Step 3: Click on that button, Copy the HTTPS link.
+
+Step 4: In your PC create a folder according to your project name.
+
+Step 5: Select that path and type "cmd".
+
+Step 6: Now add this command to clone your repository.
+
+	->git clone "paste URL"
+
+Step 7: Whenever you want to commit add this commands:
+
+	-> git add .
+	-> git commit -m "Message"
+	-> git push
